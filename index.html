@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budunlik</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="text-center bg-cyan-600 ">
+    <div class=" h-[320px] w-[400px]  rounded-[10px]  p-[20px] bg-gray-200 mx-auto mt-[160px] ">
+       <div class="container flex justify-center items-center">
+        <img class="w-8 pt-[5px]" src="./assets/img/alarm-clock-regular-full.svg" alt="">
+        <h1 class="text-[48px] text-blue-700 font-bold">Budunlik</h1>
+        
+       </div>
+
+        <input type="time" id="time"
+            class="bg-gray-50 h-[35px] mb-[10px] w-[300px] mt-[20px] cursor-pointer shadow-blue 500/100 hover:shadow-blue-700/70  border-gray-300 text-gray-900 text-sm rounded-lg border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body" />
+
+        <div>
+            <button class="font-bold bg-blue-700 rounded-[5px] text-white p-[9px] mt-[15px] w-[290px] cursor-pointer">Budinlik qo'shish</button>
+        </div>
+
+        <audio id="audio" controls class="opacity-0 w-[1px] h-[1px]">
+            <source src="./assets/audio/janob-rasul-yomonsan_(uzhits.net).mp3">
+        </audio>
+
+
+        <button class="font-bold bg-red-600 rounded-[5px] text-white p-[5px] cursor-pointer mt-[20px]" id="stop">To'xtatish</button>
+        <button class="font-bold bg-green-400 rounded-[5px] text-white p-[5px] cursor-pointer" id="continue">Davom etish</button>
+
+    </div>
+    <video src=""></video>
+
+    <script src="./js/maen.js"></script>
+</body>
+
+</html>
